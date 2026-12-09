@@ -12,4 +12,3 @@ Journal Reviewer
 
 Conference Reviewer
 ------------
-- COTA International Conference of Transportation Professionals (CICTP)
